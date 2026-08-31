@@ -16,6 +16,3 @@ a pythonn-based students managment system built using streamlit and SQlit
 -strreamlite-
 -SQlite
 -pandas
--git
--github
-
