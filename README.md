@@ -1,6 +1,7 @@
-#students management & CGPA dashboard
+# students management & CGPA dashboard
 a pythonn-based students managment system built using streamlit and SQlit
-##features
+
+## features
 -add students
 -view students
 -delete students
